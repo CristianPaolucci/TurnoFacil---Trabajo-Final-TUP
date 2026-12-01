@@ -12,6 +12,8 @@ import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.sql.Timestamp;
+import java.time.Instant;
 import java.time.LocalDate;
 import java.time.LocalTime;
 import java.util.ArrayList;
@@ -75,8 +77,8 @@ class RestriccionExclusionDbTest {
 
     private static long crearUsuario(String rol) throws SQLException {
         long id = insertar(admin,
-                "INSERT INTO usuarios (nombre, apellido, email, password, rol, activo) VALUES (?,?,?,?,?,?) RETURNING id",
-                "Test", "Exclusion", "test-" + UUID.randomUUID() + "@example.com", "no-es-un-hash-real", rol, true);
+                "INSERT INTO usuarios (nombre, apellido, email, password, rol, activo, created_at) VALUES (?,?,?,?,?,?,?) RETURNING id",
+                "Test", "Exclusion", "test-" + UUID.randomUUID() + "@example.com", "no-es-un-hash-real", rol, true, Timestamp.from(Instant.now()));
         usuarios.add(id);
         return id;
     }
