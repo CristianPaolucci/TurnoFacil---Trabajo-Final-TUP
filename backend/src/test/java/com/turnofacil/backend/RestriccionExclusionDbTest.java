@@ -86,8 +86,8 @@ class RestriccionExclusionDbTest {
     private static long crearProfesional() throws SQLException {
         long usuario = crearUsuario("PROFESIONAL");
         return insertar(admin,
-                "INSERT INTO profesionales (usuario_id, especialidad_id, telefono) VALUES (?,?,?) RETURNING id",
-                (int) usuario, (int) especialidadId, "000");
+                "INSERT INTO profesionales (usuario_id, especialidad_id, telefono, activo) VALUES (?,?,?,?) RETURNING id",
+                (int) usuario, (int) especialidadId, "000", true);
     }
 
     private static void insertarTurno(Connection c, long profesional, LocalTime hora, int duracion, String estado) throws SQLException {
