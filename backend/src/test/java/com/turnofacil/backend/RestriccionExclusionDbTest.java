@@ -75,8 +75,8 @@ class RestriccionExclusionDbTest {
 
     private static long crearUsuario(String rol) throws SQLException {
         long id = insertar(admin,
-                "INSERT INTO usuarios (nombre, apellido, email, password, rol) VALUES (?,?,?,?,?) RETURNING id",
-                "Test", "Exclusion", "test-" + UUID.randomUUID() + "@example.com", "no-es-un-hash-real", rol);
+                "INSERT INTO usuarios (nombre, apellido, email, password, rol, activo) VALUES (?,?,?,?,?,?) RETURNING id",
+                "Test", "Exclusion", "test-" + UUID.randomUUID() + "@example.com", "no-es-un-hash-real", rol, true);
         usuarios.add(id);
         return id;
     }
