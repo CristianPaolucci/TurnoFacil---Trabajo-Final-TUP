@@ -821,9 +821,9 @@ Implementación de:
 
 | Entregable | Enlace |
 | :--- | :--- |
-| 🌐 Sistema desplegado online | **PENDIENTE:** completar con la URL del frontend (guía en [`docs/DESPLIEGUE.md`](docs/DESPLIEGUE.md)) |
-| 📄 Informe final (PDF) | **PENDIENTE:** agregar el PDF al repositorio y enlazarlo acá |
-| 🎬 Video explicativo | **PENDIENTE:** completar con el enlace al video |
+| 🌐 Sistema desplegado online | Backend (Render): [`https://turnofacil-backend-iqvd.onrender.com`](https://turnofacil-backend-iqvd.onrender.com) · Base de datos: PostgreSQL en Supabase (`aws-1-us-west-2.pooler.supabase.com`) · Frontend local en Vite (`http://localhost:5173`) *(ver guía en [`docs/DESPLIEGUE.md`](docs/DESPLIEGUE.md))* |
+| 📄 Informe final (PDF) | [`docs/Informe - Trabajo Final Grupo 189.pdf`](docs/Informe%20-%20Trabajo%20Final%20Grupo%20189.pdf) |
+| 🎬 Video explicativo | [Ver video en YouTube](https://youtu.be/9usbQ1Yvi_0) |
 | 🧪 Prueba de concurrencia (restricción `EXCLUDE`) | [`docs/PRUEBA_CONCURRENCIA.md`](docs/PRUEBA_CONCURRENCIA.md) |
 
 ### ⚠️ Limitaciones conocidas
