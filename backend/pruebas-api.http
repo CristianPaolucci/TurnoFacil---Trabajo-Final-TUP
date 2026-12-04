@@ -8,7 +8,7 @@
 
 @baseUrl = http://localhost:8080
 @adminEmail = admin@turnofacil.com
-@adminPassword = Admin12345
+@adminPassword = <tu-clave-de-admin>
 
 ### Si repetís la prueba, cambiá estos emails (ya existen en la base)
 @proEmail = profesional1@test.com
