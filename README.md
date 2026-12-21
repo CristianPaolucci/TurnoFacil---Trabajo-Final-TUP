@@ -248,7 +248,7 @@ Para evitar el crecimiento descontrolado del alcance (*Scope Creep*), las siguie
 
 El sistema apunta a obtener:
 
-> **Tiempos de respuesta inferiores a 2 segundos** en consultas estándar de disponibilidad de agenda.
+> **Objetivo orientativo de rendimiento** (sujeto a benchmark formal; en verificación con `curl` se observó `HTTP 502` en `0.33s`, sin validar latencia funcional ni *cold start* del plan gratuito de Render).
 
 ### 🧹 Mantenibilidad
 
@@ -806,7 +806,7 @@ Incorporación de:
 Implementación de:
 
 * 📊 Reportes estadísticos.
-* 📈 Métricas de rendimiento.
+* 📈 Rendimiento (objetivo orientativo, sin benchmark formal versionado).
 * 📅 Análisis de utilización de agendas.
 * 👥 Estadísticas sobre clientes.
 * 📋 Indicadores para profesionales.
