@@ -72,9 +72,9 @@ El sistema busca superar la simple digitalización de una agenda, proporcionando
 
 ## ⚠️ Problemática y Justificación
 
-### 🧪 Validación del Problema (Casos Documentados y Observación Directa)
+### 🧪 Validación del Problema (Encuesta Exploratoria y Casos Documentados)
 
-Dado que el proyecto se trabajó principalmente enfocado en el dominio de turnos médicos sin realizar encuestas formales ni entrevistas externas, la validación del problema se apoya en **casos reales observados de solicitud y gestión de turnos** y en el contraste directo con el comportamiento del sistema **TurnoFácil**:
+En el informe final se documentó una validación exploratoria mediante una encuesta de 3 respuestas (con el alcance y limitación muestral correspondientes), complementada con **casos reales observados de solicitud y gestión de turnos** y en el contraste directo con el comportamiento del sistema **TurnoFácil**:
 
 - **Caso 1 — Consulta de disponibilidad y coordinación manual de turnos médicos:** Al solicitar un turno médico por canales informales o de coordinación manual, la disponibilidad real no siempre es visible de forma inmediata y requiere ida y vuelta para verificar días y horarios libres. En **TurnoFácil**, este punto se aborda mediante la configuración previa de días y franjas horarias del profesional (`HU03` y `RN-01`) y la reserva sobre espacios disponibles (`HU02`).
 - **Caso 2 — Riesgo de superposición y falta de control de horarios ocupados:** Cuando la agenda se gestiona de manera manual o descentralizada, existe el riesgo de asignar dos citas en el mismo horario o no reflejar a tiempo un turno ya tomado. En **TurnoFácil**, esto se controla mediante la validación de rangos horarios y la restricción de exclusión `no_solapamiento_turnos` en PostgreSQL (`RN-02`).
