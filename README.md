@@ -202,7 +202,6 @@ Puede:
 
 * Alta de profesionales.
 * Baja de profesionales.
-* Modificación de perfiles.
 * Configuración de días disponibles.
 * Configuración de horarios de atención.
 
