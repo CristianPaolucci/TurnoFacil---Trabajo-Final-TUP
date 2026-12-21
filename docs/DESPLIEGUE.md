@@ -71,3 +71,8 @@ Volver a Render y completar `CORS_ALLOWED_ORIGINS` con la URL exacta del fronten
 | En el navegador: error de CORS | `CORS_ALLOWED_ORIGINS` no coincide exactamente con la URL del frontend |
 | Todas las llamadas del frontend dan 404 | `VITE_API_URL` sin `/api` al final |
 | Recargar `/login` da 404 en Vercel | Falta `frontend/vercel.json` |
+
+## Custodia operativa y administración en producción
+
+- **Infraestructura:** Render y Supabase bajo custodia de Cristian Paolucci; Vercel bajo custodia de Gabriela Carbajal.
+- **Cuenta administrativa:** la cuenta administrativa inicial quedó desactivada. La operación, asignación o reactivación de un usuario con rol `ADMINISTRADOR` en producción se coordina entre ambos responsables (mediante variables de entorno o base de datos, según corresponda).
