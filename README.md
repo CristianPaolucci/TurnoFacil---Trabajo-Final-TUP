@@ -822,7 +822,7 @@ Implementación de:
 | :--- | :--- |
 | 🌐 Sistema desplegado online | Backend (Render): [`https://turnofacil-backend-iqvd.onrender.com`](https://turnofacil-backend-iqvd.onrender.com) · Base de datos: PostgreSQL en Supabase (`host-pooler-supabase`) · Frontend (Vercel): [`https://turno-facil-trabajo-final-tup.vercel.app`](https://turno-facil-trabajo-final-tup.vercel.app) · local en Vite (`http://localhost:5173`) *(ver guía en [`docs/DESPLIEGUE.md`](docs/DESPLIEGUE.md))* |
 | 📄 Informe final (PDF) | [`docs/Informe_TurnoFacil_Pez-Paolucci-Carbajal_final.pdf`](docs/Informe_TurnoFacil_Pez-Paolucci-Carbajal_final.pdf) |
-| 🎬 Video explicativo | [Ver video en YouTube](https://youtu.be/9usbQ1Yvi_0) |
+| 🎬 Video explicativo | [Ver video en Google Drive](https://drive.google.com/drive/u/0/folders/1go5ic2O9LuuTNVT9esAjr_dJryZARf4p) |
 | 🧪 Prueba de concurrencia (restricción `EXCLUDE`) | [`docs/PRUEBA_CONCURRENCIA.md`](docs/PRUEBA_CONCURRENCIA.md) |
 
 ### ⚠️ Limitaciones conocidas
